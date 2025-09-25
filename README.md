@@ -11,7 +11,6 @@ Requirements
 Setup
 -----
 ```bash
-cd "J:/Selise_Projects/python test work"
 uv venv
 uv sync
 ```
